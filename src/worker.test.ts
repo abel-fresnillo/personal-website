@@ -21,4 +21,19 @@ describe("root Hono app", () => {
       expect(await res.text()).toBe(SENTINEL_BODY);
     },
   );
+
+  it("serves the Tools index at /tools with 200", async () => {
+    const env = stubEnv();
+    const res = await app.request("/tools", {}, env);
+
+    expect(res.status).toBe(200);
+    expect(await res.text()).toContain("Tools");
+  });
+
+  it("404s a request to an unregistered /tools/<name>", async () => {
+    const env = stubEnv();
+    const res = await app.request("/tools/does-not-exist", {}, env);
+
+    expect(res.status).toBe(404);
+  });
 });
