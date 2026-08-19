@@ -1,4 +1,5 @@
 import { Hono } from "hono";
+import { myFeed } from "./my-feed";
 
 export type ToolEntry = {
   slug: string;
@@ -52,6 +53,6 @@ export function createToolsApp(registry: ToolEntry[]) {
   return app;
 }
 
-const registry: ToolEntry[] = [];
+const registry: ToolEntry[] = [myFeed];
 
 export const toolsApp = createToolsApp(registry);
