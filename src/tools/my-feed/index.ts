@@ -1,20 +1,20 @@
 import { Hono } from "hono";
+import { renderToolsPage } from "../layout";
 import type { ToolEntry } from "../index";
 
 const app = new Hono();
 
-app.get(
-  "/",
-  (c) => c.html(`<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>My Feed</title>
-  </head>
-  <body>
-    <h1>My Feed — coming soon</h1>
-  </body>
-</html>`),
+app.get("/", (c) =>
+  c.html(
+    renderToolsPage(
+      "My Feed",
+      `
+    <a class="tool-back-link" href="/tools">&larr; Tools</a>
+    <span class="section-tag">My Feed</span>
+    <h1 class="section-heading">My Feed — coming soon</h1>
+    <p class="section-subheading">Top articles from people I follow — coming soon.</p>`,
+    ),
+  ),
 );
 
 export const myFeed: ToolEntry = {

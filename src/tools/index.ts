@@ -1,4 +1,5 @@
 import { Hono } from "hono";
+import { renderToolsPage } from "./layout";
 import { myFeed } from "./my-feed";
 
 export type ToolEntry = {
@@ -22,21 +23,22 @@ function renderIndex(registry: ToolEntry[]) {
       const slug = escapeHtml(tool.slug);
       const name = escapeHtml(tool.meta.name);
       const description = escapeHtml(tool.meta.description);
-      return `<li><a href="/tools/${slug}">${name}</a> — ${description}</li>`;
+      return `<li>
+        <a class="tool-card" href="/tools/${slug}">
+          <span class="tool-card-name">${name}</span>
+          <span class="tool-card-description">${description}</span>
+        </a>
+      </li>`;
     })
     .join("");
 
-  return `<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>Tools</title>
-  </head>
-  <body>
-    <h1>Tools</h1>
-    <ul>${items}</ul>
-  </body>
-</html>`;
+  const body = `
+    <span class="section-tag">Tools</span>
+    <h1 class="section-heading">Tools</h1>
+    <p class="section-subheading tools-intro">Personal utilities, private to Abel.</p>
+    <ul class="tools-list">${items}</ul>`;
+
+  return renderToolsPage("Tools", body);
 }
 
 export function createToolsApp(registry: ToolEntry[]) {
