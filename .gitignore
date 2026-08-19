@@ -5,6 +5,9 @@ assets/
 .DS_Store
 Thumbs.db
 
+# Node
+node_modules/
+
 # wrangler files
 .wrangler
 .dev.vars*
