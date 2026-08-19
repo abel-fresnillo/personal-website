@@ -1447,6 +1447,89 @@ footer[id] {
 }
 
 /* ==========================================================================
+   TOOLS PAGES
+   ========================================================================== */
+.tools-page {
+  background-color: var(--color-surface-alt);
+}
+
+.tools-main {
+  padding-top: calc(var(--nav-height) + var(--space-12));
+  padding-bottom: var(--space-16);
+  min-height: 100vh;
+}
+
+.tools-nav {
+  margin-left: auto;
+}
+
+.tools-breadcrumb {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-neutral-700);
+}
+
+.tools-breadcrumb:hover {
+  color: var(--color-primary-600);
+}
+
+.tools-container {
+  max-width: 720px;
+}
+
+.tools-intro {
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-8);
+}
+
+.tool-back-link {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  gap: var(--space-2);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-primary-600);
+  margin-bottom: var(--space-8);
+}
+
+.tools-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+.tool-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  transition: box-shadow var(--transition-base), transform var(--transition-base), border-color var(--transition-base);
+}
+
+.tool-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+  border-color: var(--color-primary-100);
+  color: inherit;
+}
+
+.tool-card-name {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--color-neutral-900);
+}
+
+.tool-card-description {
+  font-size: 0.9375rem;
+  color: var(--color-neutral-500);
+  max-width: none;
+}
+
+/* ==========================================================================
    REDUCED MOTION
    ========================================================================== */
 @media (prefers-reduced-motion: reduce) {

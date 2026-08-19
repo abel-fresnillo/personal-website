@@ -1,0 +1,11 @@
+src/
+docs/
+.scratch/
+package.json
+package-lock.json
+tsconfig.json
+vitest.config.ts
+wrangler.jsonc
+CONTEXT.md
+CLAUDE.md
+node_modules/
