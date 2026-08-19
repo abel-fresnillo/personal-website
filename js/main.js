@@ -12,13 +12,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     if (translations[lang].page_title)  document.title = translations[lang].page_title;
-    if (translations[lang].articles_page_title && document.body.classList.contains('articles-page')) {
-      document.title = translations[lang].articles_page_title;
-    }
     const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) {
-      const key = document.body.classList.contains('articles-page') ? 'articles_meta_desc' : 'meta_desc';
-      if (translations[lang][key]) metaDesc.content = translations[lang][key];
+    if (metaDesc && translations[lang].meta_desc) {
+      metaDesc.content = translations[lang].meta_desc;
     }
 
     localStorage.setItem('lang', lang);

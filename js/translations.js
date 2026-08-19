@@ -5,16 +5,12 @@ const translations = {
     nav_services:     "Expertise",
     nav_work:         "Work",
     nav_certs:        "Certifications",
-    nav_articles:     "Articles",
     nav_cta:          "Get In Touch",
     lang_label:       "Select language",
 
     // ── Page meta ────────────────────────────────────────────────────────
     page_title:   "Abel Fresnillo — Director of Architecture & Cloud Strategy Advisor",
     meta_desc:    "Abel Fresnillo helps organizations design cloud and AI architectures that deliver measurable business outcomes. Director of Architecture at CapTech Ventures. CISSP, TOGAF 10, 7× AWS certified.",
-
-    articles_page_title: "Insights & Articles — Abel Fresnillo",
-    articles_meta_desc:  "Practical perspectives on cloud architecture, agentic AI, enterprise security, and modern software delivery — by Abel Fresnillo.",
 
     // ── Hero ─────────────────────────────────────────────────────────────
     hero_eyebrow:      "Director of Architecture · Cloud & AI Strategy",
@@ -100,27 +96,6 @@ const translations = {
     cert_group_fin:   "Business & Finance",
     cert_finance_note:"Graduate-level specialization covering financial analysis, capital budgeting, and business strategy — enabling more effective communication with finance stakeholders and C-suite decision-makers.",
 
-    // ── Articles section ─────────────────────────────────────────────────
-    articles_tag:       "Insights",
-    articles_heading:   "Perspectives on technology that matters",
-    articles_sub:       "Practical writing on cloud architecture, agentic AI, enterprise security, and modern software delivery — from the field.",
-    coming_soon_title:  "Articles launching soon",
-    coming_soon_body:   "I’m writing practical, field-tested perspectives on the topics I work with every day. Here’s what’s coming:",
-    topic1:             "Agentic AI in Financial Services",
-    topic2:             "AWS Well-Architected for Regulated Industries",
-    topic3:             "Security Architecture Patterns for the Enterprise",
-    topic4:             "Cloud Migration Lessons from the Field",
-    topic5:             "Building Engineering Communities of Practice",
-    articles_btn:       "Go to Articles",
-
-    // ── Articles page specific ───────────────────────────────────────────
-    articles_back:        "Back to main site",
-    articles_hero_heading:"Perspectives on technology that matters",
-    articles_hero_sub:    "Practical writing on cloud architecture, agentic AI, enterprise security, and modern software delivery — from the field.",
-    articles_notify_text: "Want to be notified when articles go live?",
-    articles_notify_btn:  "Send me a note",
-    articles_footer_back: "Back to main site",
-
     // ── Footer / Contact ─────────────────────────────────────────────────
     footer_heading:      "Ready to talk about your next project?",
     footer_sub:          "Whether you’re planning a cloud transformation, exploring AI capabilities, or navigating a critical architecture decision — I’m happy to have a conversation.",
@@ -136,16 +111,12 @@ const translations = {
     nav_services:     "Expertise",
     nav_work:         "Proyectos",
     nav_certs:        "Certificaciones",
-    nav_articles:     "Artículos",
     nav_cta:          "Contacto",
     lang_label:       "Seleccionar idioma",
 
     // ── Meta de página ───────────────────────────────────────────────────
     page_title:   "Abel Fresnillo — Director de Arquitectura y Asesor de Estrategia en la Nube",
     meta_desc:    "Abel Fresnillo ayuda a las organizaciones a diseñar arquitecturas de nube e IA que generan resultados de negocio medibles. Director de Arquitectura en CapTech Ventures. CISSP, TOGAF 10, certificado 7× en AWS.",
-
-    articles_page_title: "Perspectivas y Artículos — Abel Fresnillo",
-    articles_meta_desc:  "Reflexiones prácticas sobre arquitectura de nube, IA agéntica, seguridad empresarial y entrega de software moderna — por Abel Fresnillo.",
 
     // ── Hero ─────────────────────────────────────────────────────────────
     hero_eyebrow:       "Director de Arquitectura · Estrategia de IA y Nube",
@@ -230,27 +201,6 @@ const translations = {
     cert_group_aws:   "Certificaciones AWS",
     cert_group_fin:   "Negocios y Finanzas",
     cert_finance_note:"Especialización de nivel de posgrado que cubre análisis financiero, presupuesto de capital y estrategia empresarial — permitiendo una comunicación más efectiva con los equipos de finanzas y los tomadores de decisiones del C-suite.",
-
-    // ── Sección Artículos ───────────────────────────────────────────────────
-    articles_tag:      "Perspectivas",
-    articles_heading:  "Perspectivas sobre tecnología que importa",
-    articles_sub:      "Reflexiones prácticas sobre arquitectura de nube, IA agéntica, seguridad empresarial y entrega de software moderna — desde el campo.",
-    coming_soon_title: "Artículos próximamente",
-    coming_soon_body:  "Estoy escribiendo perspectivas prácticas, probadas en el campo, sobre los temas con los que trabajo todos los días. Esto es lo que viene:",
-    topic1:            "IA Agéntica en Servicios Financieros",
-    topic2:            "AWS Well-Architected para Industrias Reguladas",
-    topic3:            "Patrones de Arquitectura de Seguridad para la Empresa",
-    topic4:            "Lecciones de Migración a la Nube desde el Campo",
-    topic5:            "Construyendo Comunidades de Práctica de Ingeniería",
-    articles_btn:      "Ver artículos",
-
-    // ── Página de Artículos ─────────────────────────────────────────────────
-    articles_back:        "Volver al sitio principal",
-    articles_hero_heading:"Perspectivas sobre tecnología que importa",
-    articles_hero_sub:    "Reflexiones prácticas sobre arquitectura de nube, IA agéntica, seguridad empresarial y entrega de software moderna — desde el campo.",
-    articles_notify_text: "¿Quieres recibir una notificación cuando los artículos estén disponibles?",
-    articles_notify_btn:  "Envíame un mensaje",
-    articles_footer_back: "Volver al sitio principal",
 
     // ── Pie de página / Contacto ───────────────────────────────────────────
     footer_heading:      "¿Listo para hablar sobre tu próximo proyecto?",
