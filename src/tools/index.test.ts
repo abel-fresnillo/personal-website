@@ -20,4 +20,27 @@ describe("createToolsApp", () => {
     expect(res.status).toBe(200);
     expect(await res.text()).toBe("fixture tool response");
   });
+
+  it("escapes tool metadata when rendering the index", async () => {
+    const fixtureApp = new Hono();
+    fixtureApp.get("/", (c) => c.text("fixture tool response"));
+
+    const toolsApp = createToolsApp([
+      {
+        slug: "fixture-tool",
+        app: fixtureApp,
+        meta: {
+          name: '<script>alert("xss")</script>',
+          description: "Tom & Jerry's \"cartoon\"",
+        },
+      },
+    ]);
+
+    const res = await toolsApp.request("/");
+    const body = await res.text();
+
+    expect(body).not.toContain("<script>alert(\"xss\")</script>");
+    expect(body).toContain("&lt;script&gt;");
+    expect(body).toContain("Tom &amp; Jerry&#39;s &quot;cartoon&quot;");
+  });
 });
